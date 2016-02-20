@@ -5,6 +5,10 @@ _-song by_
 Artist: http://audionautix.com/
 
 _-game by_
-* game by GridTech, go to our website at gridtech.wix.com/gridtech
+* GridTech, go to our website at gridtech.wix.com/gridtech
+
+_-art by_
+* Quacksand
+* GridTech Inc.
 
 
